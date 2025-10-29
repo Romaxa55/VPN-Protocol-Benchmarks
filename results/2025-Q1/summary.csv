@@ -1,0 +1,6 @@
+protocol,download_mbps,upload_mbps,latency_ms,cpu_percent,memory_mb,china_uptime,russia_uptime,iran_uptime,detection_rate
+vless,887,854,7,12,38,89,94,86,5
+wireguard,412,398,15,25,48,32,45,28,60
+shadowsocks,215,201,22,40,52,58,67,51,40
+openvpn,98,95,58,85,78,8,12,5,95
+
